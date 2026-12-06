@@ -8,7 +8,7 @@ A data-cleaning, optimization and exploratory analysis of **19,158 learners** of
 
 The full write-up, with charts and recommendations, is in **[Coursera_Learner_Career_Insights_Report.pdf](Coursera_Learner_Career_Insights_Report.pdf)**. The analysis itself is in **[HR_job_change_analysis.ipynb](HR_job_change_analysis.ipynb)**, saved with its outputs so it can be read directly on GitHub.
 
-![Job-change rate by learner segment](images/job_change_by_segment.png)
+
 
 ## Key results
 
