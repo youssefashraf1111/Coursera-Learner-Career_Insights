@@ -1,4 +1,4 @@
-#Coursera Learner Career Insights: Who Is Ready for a Job Change After Data Science Training?
+# Coursera Learner Career Insights: Who Is Ready for a Job Change After Data Science Training?
 
 A data-cleaning, optimization and exploratory analysis of **19,158 learners** of a data-science training program (HR analytics). The project answers three questions:
 
